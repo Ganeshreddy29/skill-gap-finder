@@ -1,0 +1,8 @@
+Job Title: Data Analyst (Fresher) - sample posting for testing
+Company: BrightData Solutions (fake company)
+We are looking for a Data Analyst to join our analytics team.
+Required: strong Python and SQL skills, plus Excel for reporting.
+You will build dashboards in Power BI and apply Statistics to sales data.
+Use Git to manage your code and scripts.
+Nice to have: basic javascript and some ML knowledge.
+Location: Bengaluru | Experience: 0-1 years
