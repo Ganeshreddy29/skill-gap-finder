@@ -7,7 +7,8 @@ A Python + pandas + Streamlit app that compares your skills with company job req
 - [x] Day 1: Python basics, Git and GitHub setup
 - [x] Day 2: Sets, dictionaries, file reading, a first skill finder
 - [x] Day 3: pandas basics, loading and cleaning a CSV
-- [ ] Day 4: collect job postings data
+- [x] Day 4: collect job postings data
+- [ ] Day 5: clean and check the dataset
 
 ## What Day 2 does
 
@@ -29,9 +30,27 @@ Known issue: "java" is wrongly found inside "javascript". This will be fixed on 
 - counts postings per role and filters Data Analyst postings
 - adds a lowercase description column and counts postings that mention SQL
 
+## What Day 4 does
+
+`day4.py` builds a small dataset of real job postings from the big Kaggle file:
+
+- loads only the needed columns from `data/raw/postings.csv`
+- drops rows with an empty title or description
+- gives each posting a role (Data Analyst, ML Engineer, Java Developer, Web Developer) by matching keywords in the job title, without counting "JavaScript" jobs as Java
+- removes duplicate postings
+- keeps at most 60 random postings per role (`random_state=42`)
+- saves the result to `data/jobs.csv` (240 postings, about 0.7 MB)
+
+## Data source
+
+Job postings come from the Kaggle dataset **"LinkedIn Job Postings (2023-2024)"** by Arsh Koneru, licensed under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).
+
+The raw file (`data/raw/postings.csv`, about 500 MB) is not included in this repository because of its size. To run `day4.py`, download it from Kaggle and place it at `data/raw/postings.csv`.
+
 ## How to run
 
 ```
 python3 day2.py
 python3 day3.py
+python3 day4.py
 ```

@@ -13,6 +13,9 @@ env/
 # Streamlit local secrets
 .streamlit/secrets.toml
 
+# Raw downloaded datasets (too big for GitHub)
+data/raw/
+
 # Jupyter checkpoints
 .ipynb_checkpoints/
 
