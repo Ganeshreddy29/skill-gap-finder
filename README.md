@@ -8,7 +8,8 @@ A Python + pandas + Streamlit app that compares your skills with company job req
 - [x] Day 2: Sets, dictionaries, file reading, a first skill finder
 - [x] Day 3: pandas basics, loading and cleaning a CSV
 - [x] Day 4: collect job postings data
-- [ ] Day 5: clean and check the dataset
+- [x] Day 5: clean and check the dataset
+- [ ] Day 6: build the skills list (skills.json)
 
 ## What Day 2 does
 
@@ -41,6 +42,16 @@ Known issue: "java" is wrongly found inside "javascript". This will be fixed on 
 - keeps at most 60 random postings per role (`random_state=42`)
 - saves the result to `data/jobs.csv` (240 postings, about 0.7 MB)
 
+## What Day 5 does
+
+`day5.py` checks and cleans `data/jobs.csv`:
+
+- looks at description lengths, the shortest descriptions, the unique titles per role and one sample description per role
+- cleans each description with `clean_text()` (lowercase, remove web links, newlines and extra spaces) into a new `desc_clean` column
+- removes postings whose cleaned description is shorter than 200 characters
+- removes "Online Data Analyst" search-rating gig jobs, which are not real analyst jobs
+- saves the result to `data/jobs_clean.csv` (235 postings)
+
 ## Data source
 
 Job postings come from the Kaggle dataset **"LinkedIn Job Postings (2023-2024)"** by Arsh Koneru, licensed under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).
@@ -53,4 +64,5 @@ The raw file (`data/raw/postings.csv`, about 500 MB) is not included in this rep
 python3 day2.py
 python3 day3.py
 python3 day4.py
+python3 day5.py
 ```
