@@ -9,7 +9,8 @@ A Python + pandas + Streamlit app that compares your skills with company job req
 - [x] Day 3: pandas basics, loading and cleaning a CSV
 - [x] Day 4: collect job postings data
 - [x] Day 5: clean and check the dataset
-- [ ] Day 6: build the skills list (skills.json)
+- [x] Day 6: build the skills list (skills.json)
+- [ ] Day 7: skill extractor with word boundaries
 
 ## What Day 2 does
 
@@ -52,6 +53,17 @@ Known issue: "java" is wrongly found inside "javascript". This will be fixed on 
 - removes "Online Data Analyst" search-rating gig jobs, which are not real analyst jobs
 - saves the result to `data/jobs_clean.csv` (235 postings)
 
+## What Day 6 does
+
+`skills.json` is the list of skills the project looks for: 153 skills in 10 categories (programming, databases, data analysis, ML/AI, web frontend, web backend, Java ecosystem, cloud/DevOps, tools, soft skills). Each skill has a category and a list of aliases, which are other ways to write it (for example "powerbi" for "power bi").
+
+`day6.py` loads `skills.json` and checks it:
+
+- counts the skills, and the skills in each category
+- checks that every skill name and alias is lowercase
+- builds `alias_to_skill`, which maps every alias to its main skill, and checks that no alias belongs to two skills
+- tests `get_main_skill()`, which turns an alias like "sklearn" into its main skill ("scikit-learn")
+
 ## Data source
 
 Job postings come from the Kaggle dataset **"LinkedIn Job Postings (2023-2024)"** by Arsh Koneru, licensed under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).
@@ -65,4 +77,5 @@ python3 day2.py
 python3 day3.py
 python3 day4.py
 python3 day5.py
+python3 day6.py
 ```
