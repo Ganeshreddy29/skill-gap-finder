@@ -10,7 +10,8 @@ A Python + pandas + Streamlit app that compares your skills with company job req
 - [x] Day 4: collect job postings data
 - [x] Day 5: clean and check the dataset
 - [x] Day 6: build the skills list (skills.json)
-- [ ] Day 7: skill extractor with word boundaries
+- [x] Day 7: skill extractor with word boundaries
+- [ ] Day 8: check extractor accuracy on hand-tagged postings
 
 ## What Day 2 does
 
@@ -64,6 +65,17 @@ Known issue: "java" is wrongly found inside "javascript". This will be fixed on 
 - builds `alias_to_skill`, which maps every alias to its main skill, and checks that no alias belongs to two skills
 - tests `get_main_skill()`, which turns an alias like "sklearn" into its main skill ("scikit-learn")
 
+## What Day 7 does
+
+`extractor.py` is a reusable module. Its function `extract_skills(text)` returns the skills from `skills.json` that appear in a text. It matches each alias only as a whole word, so "java" is no longer found inside "javascript" (the Day 2 bug), and it also works for skills with symbols like "c++", "c#" and ".net". Longer aliases are checked first, so "c" is not found inside "c++". Run `python3 extractor.py` to see a few examples.
+
+`day7.py` uses `extract_skills()`:
+
+- shows the old "in" check next to the new extractor for a few sentences
+- runs 13 hand-written tests and prints PASS or FAIL for each
+- finds the skills in all 235 postings in `data/jobs_clean.csv`, and prints the average number of skills per posting and the top 15 skills
+- saves the result to `data/jobs_skills.csv`, with the skills stored as text like "python;sql;excel"
+
 ## Data source
 
 Job postings come from the Kaggle dataset **"LinkedIn Job Postings (2023-2024)"** by Arsh Koneru, licensed under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).
@@ -78,4 +90,5 @@ python3 day3.py
 python3 day4.py
 python3 day5.py
 python3 day6.py
+python3 day7.py
 ```
