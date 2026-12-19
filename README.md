@@ -11,7 +11,8 @@ A Python + pandas + Streamlit app that compares your skills with company job req
 - [x] Day 5: clean and check the dataset
 - [x] Day 6: build the skills list (skills.json)
 - [x] Day 7: skill extractor with word boundaries
-- [ ] Day 8: check extractor accuracy on hand-tagged postings
+- [x] Day 8: check extractor accuracy
+- [ ] Day 9: role profiles (skill demand per role)
 
 ## What Day 2 does
 
@@ -76,6 +77,26 @@ Known issue: "java" is wrongly found inside "javascript". This will be fixed on 
 - finds the skills in all 235 postings in `data/jobs_clean.csv`, and prints the average number of skills per posting and the top 15 skills
 - saves the result to `data/jobs_skills.csv`, with the skills stored as text like "python;sql;excel"
 
+## What Day 8 does
+
+`data/hand_tagged.json` holds 20 postings (5 per role, picked with `random_state=42`) and the skills each one really asks for. These labels were drafted by careful reading of each description with AI assistance, not by running the extractor. The file also lists the labeling rules, and real skills that are missing from `skills.json`.
+
+`day8.py` compares what `extract_skills()` finds with these labels:
+
+- shows, for each posting, the false positives (found but not really asked for) and the misses (asked for but not found)
+- prints precision (correct / all found) and recall (correct / all real)
+- prints the most common false positives and misses
+- reviews risky short words (c, r, go, ai, excel, spring, react, spark, bootstrap, rag, sas) across all 235 postings, with examples
+
+Results on the 20 hand-tagged postings:
+
+| | Precision | Recall |
+|---|---|---|
+| Before fixes | 91.4% | 84.5% |
+| After fixes | 92.5% | 86.0% |
+
+Fixes made to `skills.json`: the aliases "c" and "go" were removed, because they mostly matched normal text (for example "c-suite" and "go above and beyond"). C and Go are now found through safer phrases like "c programming" and "golang". A few safe aliases were added: "statistical modeling", "unit test", "problem solver", "object oriented design" and "predictive models". The fixes were chosen while looking at these same 20 postings, so the after numbers are a little optimistic.
+
 ## Data source
 
 Job postings come from the Kaggle dataset **"LinkedIn Job Postings (2023-2024)"** by Arsh Koneru, licensed under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).
@@ -91,4 +112,5 @@ python3 day4.py
 python3 day5.py
 python3 day6.py
 python3 day7.py
+python3 day8.py
 ```

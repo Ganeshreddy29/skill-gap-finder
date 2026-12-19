@@ -1,0 +1,173 @@
+{
+  "about": "20 postings from data/jobs_clean.csv (5 per role, picked with df[df['role'] == role].sample(n=5, random_state=42)). True skills were drafted by careful reading of desc_clean with AI assistance (Claude), without running extractor.py. Only main skill names from skills.json are used in true_skills.",
+  "rules": [
+    "A skill counts if the posting asks for it: required, preferred or 'a plus', or named in the job's own duties.",
+    "Not counted: company descriptions and values, legal and benefits text, degree subjects (e.g. 'degree in statistics'), people or teams (e.g. 'sales leadership'), and everyday words (e.g. 'go above and beyond').",
+    "Soft skills count only when asked for as a skill or quality (e.g. 'strong communication skills'), not when only implied by a duty (e.g. 'communicate findings').",
+    "Any wording counts, not only the aliases in skills.json (e.g. 'statistical modeling' = statistics, 'mongo db' = mongodb).",
+    "'data analysis' counts only when analyzing data is named explicitly.",
+    "A preferred certification in a skill counts as that skill (e.g. 'aws developer certification' = aws)."
+  ],
+  "postings": [
+    {
+      "job_id": 3889414951,
+      "role": "Data Analyst",
+      "title": "Data Analyst Supporting the FBI with Security Clearance",
+      "true_skills": ["attention to detail", "communication", "excel", "teamwork"],
+      "missing_from_skills_json": ["customer service", "data entry", "microsoft powerpoint", "microsoft word", "organizational skills", "prioritization"],
+      "notes": "'analyzes ... information' is not counted as data analysis."
+    },
+    {
+      "job_id": 3902802384,
+      "role": "Data Analyst",
+      "title": "Data Analyst",
+      "true_skills": ["attention to detail", "data analysis", "data visualization", "excel", "power bi", "tableau"],
+      "missing_from_skills_json": ["business intelligence", "domo", "google sheets", "microstrategy", "zoho"],
+      "notes": "'statistics' is only a degree subject and 'collaboration' only a company value: not counted. 'domo data warehouse' describes the Domo product, so data warehousing is not counted."
+    },
+    {
+      "job_id": 3904394509,
+      "role": "Data Analyst",
+      "title": "Entry Level Data Analyst",
+      "true_skills": ["analytical skills", "collaboration", "communication", "data analysis", "data cleaning", "data visualization", "teamwork"],
+      "missing_from_skills_json": ["adaptability"],
+      "notes": ""
+    },
+    {
+      "job_id": 3894551518,
+      "role": "Data Analyst",
+      "title": "Data Analyst",
+      "true_skills": ["python"],
+      "missing_from_skills_json": [],
+      "notes": "Very short posting."
+    },
+    {
+      "job_id": 3887499080,
+      "role": "Data Analyst",
+      "title": "Sales Data Analyst/Consultant",
+      "true_skills": [],
+      "missing_from_skills_json": ["change management", "influencing skills", "organizational skills", "salesforce"],
+      "notes": "'statistics' is only a degree subject, and 'sales leadership' means people, not the skill: not counted. No skill from skills.json is really asked for."
+    },
+    {
+      "job_id": 3901959900,
+      "role": "ML Engineer",
+      "title": "Machine Learning Engineer",
+      "true_skills": ["collaboration", "communication", "critical thinking", "data analysis", "feature engineering", "java", "keras", "machine learning", "neural networks", "problem solving", "python", "r", "statistics", "tensorflow"],
+      "missing_from_skills_json": ["data preprocessing", "model evaluation", "pattern recognition"],
+      "notes": "'eduphoria.ai' is the company name: artificial intelligence not counted."
+    },
+    {
+      "job_id": 3895595256,
+      "role": "ML Engineer",
+      "title": "Machine Learning Engineer, Recommendation - E-Commerce",
+      "true_skills": ["apache spark", "c++", "data analysis", "data structures and algorithms", "deep learning", "feature engineering", "java", "machine learning", "natural language processing", "predictive modeling", "python", "pytorch", "r", "tensorflow"],
+      "missing_from_skills_json": ["big data", "causal inference", "data mining", "data pipelines", "information retrieval", "mapreduce", "mxnet", "recommendation systems"],
+      "notes": "nlp and cv in the team descriptions are not counted; nlp is counted from the preferred qualifications. 'mr' = mapreduce."
+    },
+    {
+      "job_id": 3902347170,
+      "role": "ML Engineer",
+      "title": "Machine Learning Engineer [4414]",
+      "true_skills": ["artificial intelligence", "collaboration", "data modeling", "data structures and algorithms", "deep learning", "machine learning", "natural language processing", "python", "r", "scala"],
+      "missing_from_skills_json": ["data mining", "data pipelines", "distributed computing", "information retrieval", "pattern recognition", "presto", "recommendation systems", "system design"],
+      "notes": "ml and recommendation systems in the company intro are not counted on their own; ml, ai and nlp are counted from the qualifications."
+    },
+    {
+      "job_id": 3890861573,
+      "role": "ML Engineer",
+      "title": "Senior Machine Learning Engineer",
+      "true_skills": ["analytical skills", "collaboration", "communication", "data analysis", "data visualization", "deep learning", "etl", "feature engineering", "machine learning", "problem solving", "python", "pytorch", "statistics", "tensorflow"],
+      "missing_from_skills_json": ["cloud computing", "data preprocessing", "distributed computing", "high performance computing", "model evaluation"],
+      "notes": "'generative ai' appears only in the company mission: not counted."
+    },
+    {
+      "job_id": 3904061915,
+      "role": "ML Engineer",
+      "title": "Lead Machine Learning Engineer",
+      "true_skills": ["artificial intelligence", "aws", "azure", "bash", "ci/cd", "collaboration", "communication", "data structures and algorithms", "docker", "git", "google cloud", "kubernetes", "langchain", "leadership", "machine learning", "mlflow", "mlops", "numpy", "pandas", "predictive modeling", "problem solving", "python", "pytorch", "rag", "sql", "stakeholder management", "tensorflow"],
+      "missing_from_skills_json": ["automated testing", "fine-tuning", "kubeflow", "mentoring", "polars", "project management", "tfx", "transformers"],
+      "notes": "'statistics' appears only as a degree subject: not counted."
+    },
+    {
+      "job_id": 3888010348,
+      "role": "Java Developer",
+      "title": "Java Developer (Clearance needed: TS/SCI w/ Full Scope Poly)",
+      "true_skills": ["apache spark", "aws", "hadoop", "java", "solr"],
+      "missing_from_skills_json": ["big data", "cloud computing", "hbase"],
+      "notes": ""
+    },
+    {
+      "job_id": 3898158682,
+      "role": "Java Developer",
+      "title": "Java Developer with Mongo DB",
+      "true_skills": ["analytical skills", "communication", "java", "microservices", "mongodb", "problem solving", "spring", "teamwork"],
+      "missing_from_skills_json": ["cloud computing"],
+      "notes": "'agile', 'business intelligence' and 'cloud computing' in the company description are not counted from there."
+    },
+    {
+      "job_id": 3903832206,
+      "role": "Java Developer",
+      "title": "Full Stack Java Developer",
+      "true_skills": ["agile", "angular", "apache kafka", "aws", "ci/cd", "collaboration", "communication", "css", "devops", "etl", "git", "html", "java", "javascript", "microservices", "mysql", "object oriented programming", "oracle", "postgresql", "problem solving", "responsive design", "rest api", "scrum", "spring boot", "sql", "teamwork", "typescript", "ui/ux design"],
+      "missing_from_skills_json": ["adaptability", "angular material", "application security", "automated testing", "mentoring", "ngrx", "sdlc", "service oriented architecture", "single page applications", "state management", "system design", "uml"],
+      "notes": "Only 'spring boot' is asked, not plain 'spring'."
+    },
+    {
+      "job_id": 3901952488,
+      "role": "Java Developer",
+      "title": "Java Developer",
+      "true_skills": ["apache kafka", "aws", "go", "java", "leadership", "problem solving", "python", "rest api", "spring boot", "unit testing"],
+      "missing_from_skills_json": ["cloud native", "design thinking", "integration testing", "performance testing"],
+      "notes": "'go' here is the Go language ('java/spring boot or go or python', 'golang')."
+    },
+    {
+      "job_id": 3904509818,
+      "role": "Java Developer",
+      "title": "Java Developer",
+      "true_skills": ["java", "java ee", "rest api", "spring", "spring mvc"],
+      "missing_from_skills_json": ["aop", "ioc"],
+      "notes": "The text is cut off after 'aop and'."
+    },
+    {
+      "job_id": 3902355651,
+      "role": "Web Developer",
+      "title": "Frontend Developer",
+      "true_skills": [".net", "c#", "collaboration", "communication", "css", "git", "html", "javascript", "json", "power bi", "problem solving", "react", "responsive design", "sql", "ui/ux design"],
+      "missing_from_skills_json": ["blazor", "dax", "debugging", "requirements gathering"],
+      "notes": ""
+    },
+    {
+      "job_id": 3902791176,
+      "role": "Web Developer",
+      "title": "Microsoft .NET Web Developer",
+      "true_skills": [".net", "analytical skills", "angular", "communication", "html", "javascript", "oracle", "problem solving", "sql"],
+      "missing_from_skills_json": ["ajax", "azure devops", "db2", "filemanager", "ibm data studio", "iis", "mvc", "sdlc", "team foundation server", "web services"],
+      "notes": "'azure devops' is a product: listed as missing, not counted as azure or devops."
+    },
+    {
+      "job_id": 3896133028,
+      "role": "Web Developer",
+      "title": "Staff Frontend Developer",
+      "true_skills": ["aws", "ci/cd", "communication", "css", "flask", "html", "java", "javascript", "junit", "problem solving", "python", "react", "rest api", "spring", "typescript"],
+      "missing_from_skills_json": ["css-in-js", "design systems", "jest", "playwright", "react testing library", "react-query", "recharts", "single page applications", "storybook"],
+      "notes": "'use ai to assist your application' is site text, and 'go through the startup experience' / 'go into effect' are everyday words: not counted."
+    },
+    {
+      "job_id": 3885109767,
+      "role": "Web Developer",
+      "title": "Web Developer",
+      "true_skills": ["angular", "ui/ux design"],
+      "missing_from_skills_json": [],
+      "notes": "Very short posting."
+    },
+    {
+      "job_id": 3903470449,
+      "role": "Web Developer",
+      "title": "Web Developer",
+      "true_skills": ["graphql", "next.js", "react", "tailwind css", "test driven development", "typescript"],
+      "missing_from_skills_json": ["contentful", "headless cms", "netlify", "seo", "static site generation", "vercel"],
+      "notes": "'collaboration' appears only in the company values: not counted."
+    }
+  ]
+}

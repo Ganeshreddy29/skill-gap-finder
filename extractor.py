@@ -22,21 +22,26 @@ for skill in skills:
         alias_to_skill[alias] = skill
 
 
-# Build one regex pattern per alias that only matches the alias as a WHOLE word.
+# Function: build a regex pattern that only matches a word as a WHOLE word.
 #
 # Why not \b? \b only works between a letter/digit and a non-letter.
 # "c++" ends with "+", so \b after it never matches, and "c++" would never be found.
 # The same happens with "c#" (ends with #) and ".net" (starts with .).
 #
 # So instead we say it in our own words:
-#   (?<![a-z0-9])  = the character BEFORE the alias is not a letter or digit
-#   (?![a-z0-9])   = the character AFTER the alias is not a letter or digit
+#   (?<![a-z0-9])  = the character BEFORE the word is not a letter or digit
+#   (?![a-z0-9])   = the character AFTER the word is not a letter or digit
 # This stops "java" matching inside "javascript" and "ml" inside "html",
 # and still works for c++, c# and .net.
+def make_pattern(word):
+    # re.escape makes symbols like "+", "." and "#" count as normal characters
+    return r"(?<![a-z0-9])" + re.escape(word) + r"(?![a-z0-9])"
+
+
+# One pattern for every alias
 alias_patterns = {}
 for alias in alias_to_skill:
-    # re.escape makes symbols like "+", "." and "#" count as normal characters
-    alias_patterns[alias] = r"(?<![a-z0-9])" + re.escape(alias) + r"(?![a-z0-9])"
+    alias_patterns[alias] = make_pattern(alias)
 
 # All aliases sorted from longest to shortest (len = number of characters).
 # Longer aliases are checked first, so "c++" is found before "c",
