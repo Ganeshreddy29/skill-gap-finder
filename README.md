@@ -12,7 +12,8 @@ A Python + pandas + Streamlit app that compares your skills with company job req
 - [x] Day 6: build the skills list (skills.json)
 - [x] Day 7: skill extractor with word boundaries
 - [x] Day 8: check extractor accuracy
-- [ ] Day 9: role profiles (skill demand per role)
+- [x] Day 9: role profiles (skill demand per role)
+- [ ] Day 10: charts and separating soft skills
 
 ## What Day 2 does
 
@@ -97,6 +98,18 @@ Results on the 20 hand-tagged postings:
 
 Fixes made to `skills.json`: the aliases "c" and "go" were removed, because they mostly matched normal text (for example "c-suite" and "go above and beyond"). C and Go are now found through safer phrases like "c programming" and "golang". A few safe aliases were added: "statistical modeling", "unit test", "problem solver", "object oriented design" and "predictive models". The fixes were chosen while looking at these same 20 postings, so the after numbers are a little optimistic.
 
+## What Day 9 does
+
+`day9.py` builds a "role profile" for each of the 4 roles: what percent of that role's postings ask for each skill.
+
+- loads `data/jobs_skills.csv` and turns the skills text back into a list
+- counts postings per role
+- uses `explode` to give each (posting, skill) pair its own row, then `groupby` to count the postings per role and skill (each posting counts once per skill)
+- adds `total_postings`, `percent` (rounded to 1 decimal) and the skill's category from `skills.json`
+- prints the top 10 skills per role
+- saves the result to `data/role_profiles.csv` (330 rows: role, skill, category, postings_with_skill, total_postings, percent)
+- runs 3 checks: every percent is between 0 and 100, total_postings matches the postings per role, and no role has an empty profile
+
 ## Data source
 
 Job postings come from the Kaggle dataset **"LinkedIn Job Postings (2023-2024)"** by Arsh Koneru, licensed under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).
@@ -113,4 +126,5 @@ python3 day5.py
 python3 day6.py
 python3 day7.py
 python3 day8.py
+python3 day9.py
 ```
