@@ -13,7 +13,8 @@ A Python + pandas + Streamlit app that compares your skills with company job req
 - [x] Day 7: skill extractor with word boundaries
 - [x] Day 8: check extractor accuracy
 - [x] Day 9: role profiles (skill demand per role)
-- [ ] Day 10: charts and separating soft skills
+- [x] Day 10: charts and separating soft skills
+- [ ] Day 11: match score and skill gap
 
 ## What Day 2 does
 
@@ -110,6 +111,20 @@ Fixes made to `skills.json`: the aliases "c" and "go" were removed, because they
 - saves the result to `data/role_profiles.csv` (330 rows: role, skill, category, postings_with_skill, total_postings, percent)
 - runs 3 checks: every percent is between 0 and 100, total_postings matches the postings per role, and no role has an empty profile
 
+## What Day 10 does
+
+`day10.py` separates soft skills (like communication) from technical skills, and charts each role's top technical skills:
+
+- loads `data/role_profiles.csv`
+- splits it into technical skills (291 rows) and soft skills (39 rows), saved as `data/role_profiles_tech.csv` and `data/role_profiles_soft.csv`
+- prints the top 10 technical skills and the top 5 soft skills for each role
+- saves one horizontal bar chart per role in the `charts` folder (made with matplotlib)
+
+![Data Analyst: top 10 technical skills](charts/data_analyst.png)
+![Java Developer: top 10 technical skills](charts/java_developer.png)
+![ML Engineer: top 10 technical skills](charts/ml_engineer.png)
+![Web Developer: top 10 technical skills](charts/web_developer.png)
+
 ## Data source
 
 Job postings come from the Kaggle dataset **"LinkedIn Job Postings (2023-2024)"** by Arsh Koneru, licensed under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).
@@ -127,4 +142,5 @@ python3 day6.py
 python3 day7.py
 python3 day8.py
 python3 day9.py
+python3 day10.py
 ```

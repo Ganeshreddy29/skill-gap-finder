@@ -1,0 +1,292 @@
+role,skill,category,postings_with_skill,total_postings,percent
+Data Analyst,sql,databases,37,58,63.8
+Data Analyst,data analysis,data_analysis,33,58,56.9
+Data Analyst,excel,data_analysis,28,58,48.3
+Data Analyst,statistics,data_analysis,21,58,36.2
+Data Analyst,tableau,data_analysis,15,58,25.9
+Data Analyst,power bi,data_analysis,14,58,24.1
+Data Analyst,python,programming,14,58,24.1
+Data Analyst,data visualization,data_analysis,13,58,22.4
+Data Analyst,data warehousing,data_analysis,10,58,17.2
+Data Analyst,r,programming,10,58,17.2
+Data Analyst,sas,data_analysis,8,58,13.8
+Data Analyst,agile,tools,5,58,8.6
+Data Analyst,data cleaning,data_analysis,5,58,8.6
+Data Analyst,javascript,programming,4,58,6.9
+Data Analyst,predictive modeling,ml_ai,4,58,6.9
+Data Analyst,azure,cloud_devops,3,58,5.2
+Data Analyst,data modeling,databases,3,58,5.2
+Data Analyst,etl,data_analysis,3,58,5.2
+Data Analyst,git,tools,3,58,5.2
+Data Analyst,java,programming,3,58,5.2
+Data Analyst,apache spark,data_analysis,2,58,3.4
+Data Analyst,artificial intelligence,ml_ai,2,58,3.4
+Data Analyst,aws,cloud_devops,2,58,3.4
+Data Analyst,ci/cd,cloud_devops,2,58,3.4
+Data Analyst,data structures and algorithms,programming,2,58,3.4
+Data Analyst,devops,cloud_devops,2,58,3.4
+Data Analyst,hadoop,data_analysis,2,58,3.4
+Data Analyst,html,web_frontend,2,58,3.4
+Data Analyst,jira,tools,2,58,3.4
+Data Analyst,machine learning,ml_ai,2,58,3.4
+Data Analyst,sql server,databases,2,58,3.4
+Data Analyst,alteryx,data_analysis,1,58,1.7
+Data Analyst,bash,programming,1,58,1.7
+Data Analyst,bigquery,databases,1,58,1.7
+Data Analyst,css,web_frontend,1,58,1.7
+Data Analyst,databricks,cloud_devops,1,58,1.7
+Data Analyst,docker,cloud_devops,1,58,1.7
+Data Analyst,generative ai,ml_ai,1,58,1.7
+Data Analyst,github,tools,1,58,1.7
+Data Analyst,jdbc,java_ecosystem,1,58,1.7
+Data Analyst,jpa,java_ecosystem,1,58,1.7
+Data Analyst,jquery,web_frontend,1,58,1.7
+Data Analyst,jsp,java_ecosystem,1,58,1.7
+Data Analyst,junit,java_ecosystem,1,58,1.7
+Data Analyst,kubernetes,cloud_devops,1,58,1.7
+Data Analyst,large language models,ml_ai,1,58,1.7
+Data Analyst,matplotlib,data_analysis,1,58,1.7
+Data Analyst,mockito,java_ecosystem,1,58,1.7
+Data Analyst,postgresql,databases,1,58,1.7
+Data Analyst,redis,databases,1,58,1.7
+Data Analyst,rest api,web_backend,1,58,1.7
+Data Analyst,scrum,tools,1,58,1.7
+Data Analyst,servlets,java_ecosystem,1,58,1.7
+Data Analyst,spring,java_ecosystem,1,58,1.7
+Data Analyst,spring boot,java_ecosystem,1,58,1.7
+Data Analyst,web accessibility,web_frontend,1,58,1.7
+Java Developer,java,programming,57,60,95.0
+Java Developer,agile,tools,28,60,46.7
+Java Developer,spring boot,java_ecosystem,25,60,41.7
+Java Developer,spring,java_ecosystem,24,60,40.0
+Java Developer,ci/cd,cloud_devops,22,60,36.7
+Java Developer,aws,cloud_devops,20,60,33.3
+Java Developer,microservices,web_backend,20,60,33.3
+Java Developer,sql,databases,19,60,31.7
+Java Developer,angular,web_frontend,18,60,30.0
+Java Developer,git,tools,18,60,30.0
+Java Developer,jenkins,cloud_devops,16,60,26.7
+Java Developer,rest api,web_backend,16,60,26.7
+Java Developer,java ee,java_ecosystem,15,60,25.0
+Java Developer,oracle,databases,15,60,25.0
+Java Developer,javascript,programming,14,60,23.3
+Java Developer,apache kafka,web_backend,12,60,20.0
+Java Developer,kubernetes,cloud_devops,12,60,20.0
+Java Developer,scrum,tools,12,60,20.0
+Java Developer,devops,cloud_devops,11,60,18.3
+Java Developer,jira,tools,10,60,16.7
+Java Developer,azure,cloud_devops,9,60,15.0
+Java Developer,hibernate,java_ecosystem,9,60,15.0
+Java Developer,mongodb,databases,9,60,15.0
+Java Developer,docker,cloud_devops,8,60,13.3
+Java Developer,html,web_frontend,8,60,13.3
+Java Developer,maven,java_ecosystem,8,60,13.3
+Java Developer,linux,cloud_devops,7,60,11.7
+Java Developer,nosql,databases,7,60,11.7
+Java Developer,postgresql,databases,7,60,11.7
+Java Developer,python,programming,7,60,11.7
+Java Developer,tomcat,java_ecosystem,7,60,11.7
+Java Developer,unit testing,tools,7,60,11.7
+Java Developer,css,web_frontend,6,60,10.0
+Java Developer,github,tools,6,60,10.0
+Java Developer,jpa,java_ecosystem,6,60,10.0
+Java Developer,junit,java_ecosystem,6,60,10.0
+Java Developer,test driven development,tools,6,60,10.0
+Java Developer,mysql,databases,5,60,8.3
+Java Developer,react,web_frontend,5,60,8.3
+Java Developer,apache spark,data_analysis,4,60,6.7
+Java Developer,data structures and algorithms,programming,4,60,6.7
+Java Developer,jquery,web_frontend,4,60,6.7
+Java Developer,object oriented programming,programming,4,60,6.7
+Java Developer,artificial intelligence,ml_ai,3,60,5.0
+Java Developer,bash,programming,3,60,5.0
+Java Developer,data analysis,data_analysis,3,60,5.0
+Java Developer,data modeling,databases,3,60,5.0
+Java Developer,gitlab,tools,3,60,5.0
+Java Developer,google cloud,cloud_devops,3,60,5.0
+Java Developer,gradle,java_ecosystem,3,60,5.0
+Java Developer,jdbc,java_ecosystem,3,60,5.0
+Java Developer,mockito,java_ecosystem,3,60,5.0
+Java Developer,multithreading,java_ecosystem,3,60,5.0
+Java Developer,redis,databases,3,60,5.0
+Java Developer,servlets,java_ecosystem,3,60,5.0
+Java Developer,snowflake,databases,3,60,5.0
+Java Developer,sql server,databases,3,60,5.0
+Java Developer,.net,web_backend,2,60,3.3
+Java Developer,bootstrap,web_frontend,2,60,3.3
+Java Developer,json,web_backend,2,60,3.3
+Java Developer,kotlin,programming,2,60,3.3
+Java Developer,scala,programming,2,60,3.3
+Java Developer,selenium,tools,2,60,3.3
+Java Developer,spring mvc,java_ecosystem,2,60,3.3
+Java Developer,ansible,cloud_devops,1,60,1.7
+Java Developer,databricks,cloud_devops,1,60,1.7
+Java Developer,etl,data_analysis,1,60,1.7
+Java Developer,excel,data_analysis,1,60,1.7
+Java Developer,flutter,web_frontend,1,60,1.7
+Java Developer,generative ai,ml_ai,1,60,1.7
+Java Developer,go,programming,1,60,1.7
+Java Developer,hadoop,data_analysis,1,60,1.7
+Java Developer,intellij,tools,1,60,1.7
+Java Developer,jsp,java_ecosystem,1,60,1.7
+Java Developer,machine learning,ml_ai,1,60,1.7
+Java Developer,power bi,data_analysis,1,60,1.7
+Java Developer,redux,web_frontend,1,60,1.7
+Java Developer,ruby on rails,web_backend,1,60,1.7
+Java Developer,solr,databases,1,60,1.7
+Java Developer,tableau,data_analysis,1,60,1.7
+Java Developer,terraform,cloud_devops,1,60,1.7
+Java Developer,typescript,programming,1,60,1.7
+Java Developer,ui/ux design,web_frontend,1,60,1.7
+ML Engineer,machine learning,ml_ai,57,60,95.0
+ML Engineer,python,programming,50,60,83.3
+ML Engineer,artificial intelligence,ml_ai,35,60,58.3
+ML Engineer,tensorflow,ml_ai,25,60,41.7
+ML Engineer,pytorch,ml_ai,24,60,40.0
+ML Engineer,deep learning,ml_ai,21,60,35.0
+ML Engineer,natural language processing,ml_ai,17,60,28.3
+ML Engineer,azure,cloud_devops,16,60,26.7
+ML Engineer,aws,cloud_devops,15,60,25.0
+ML Engineer,java,programming,14,60,23.3
+ML Engineer,statistics,data_analysis,14,60,23.3
+ML Engineer,apache spark,data_analysis,13,60,21.7
+ML Engineer,c++,programming,13,60,21.7
+ML Engineer,google cloud,cloud_devops,13,60,21.7
+ML Engineer,large language models,ml_ai,13,60,21.7
+ML Engineer,kubernetes,cloud_devops,12,60,20.0
+ML Engineer,ci/cd,cloud_devops,11,60,18.3
+ML Engineer,generative ai,ml_ai,11,60,18.3
+ML Engineer,sql,databases,11,60,18.3
+ML Engineer,agile,tools,10,60,16.7
+ML Engineer,data analysis,data_analysis,10,60,16.7
+ML Engineer,mlops,ml_ai,10,60,16.7
+ML Engineer,computer vision,ml_ai,9,60,15.0
+ML Engineer,devops,cloud_devops,9,60,15.0
+ML Engineer,docker,cloud_devops,9,60,15.0
+ML Engineer,feature engineering,ml_ai,9,60,15.0
+ML Engineer,r,programming,9,60,15.0
+ML Engineer,scala,programming,9,60,15.0
+ML Engineer,scikit-learn,ml_ai,9,60,15.0
+ML Engineer,databricks,cloud_devops,7,60,11.7
+ML Engineer,neural networks,ml_ai,7,60,11.7
+ML Engineer,pandas,data_analysis,7,60,11.7
+ML Engineer,numpy,data_analysis,6,60,10.0
+ML Engineer,predictive modeling,ml_ai,6,60,10.0
+ML Engineer,keras,ml_ai,5,60,8.3
+ML Engineer,rag,ml_ai,5,60,8.3
+ML Engineer,apache airflow,cloud_devops,4,60,6.7
+ML Engineer,data structures and algorithms,programming,4,60,6.7
+ML Engineer,git,tools,4,60,6.7
+ML Engineer,github,tools,4,60,6.7
+ML Engineer,bash,programming,3,60,5.0
+ML Engineer,fastapi,web_backend,3,60,5.0
+ML Engineer,gitlab,tools,3,60,5.0
+ML Engineer,hadoop,data_analysis,3,60,5.0
+ML Engineer,jenkins,cloud_devops,3,60,5.0
+ML Engineer,langchain,ml_ai,3,60,5.0
+ML Engineer,microservices,web_backend,3,60,5.0
+ML Engineer,ansible,cloud_devops,2,60,3.3
+ML Engineer,c#,programming,2,60,3.3
+ML Engineer,data cleaning,data_analysis,2,60,3.3
+ML Engineer,data modeling,databases,2,60,3.3
+ML Engineer,data visualization,data_analysis,2,60,3.3
+ML Engineer,etl,data_analysis,2,60,3.3
+ML Engineer,excel,data_analysis,2,60,3.3
+ML Engineer,mlflow,ml_ai,2,60,3.3
+ML Engineer,nosql,databases,2,60,3.3
+ML Engineer,power bi,data_analysis,2,60,3.3
+ML Engineer,redshift,databases,2,60,3.3
+ML Engineer,snowflake,databases,2,60,3.3
+ML Engineer,sql server,databases,2,60,3.3
+ML Engineer,terraform,cloud_devops,2,60,3.3
+ML Engineer,test driven development,tools,2,60,3.3
+ML Engineer,apache kafka,web_backend,1,60,1.7
+ML Engineer,bigquery,databases,1,60,1.7
+ML Engineer,flask,web_backend,1,60,1.7
+ML Engineer,go,programming,1,60,1.7
+ML Engineer,jira,tools,1,60,1.7
+ML Engineer,jupyter,tools,1,60,1.7
+ML Engineer,linux,cloud_devops,1,60,1.7
+ML Engineer,mongodb,databases,1,60,1.7
+ML Engineer,mysql,databases,1,60,1.7
+ML Engineer,oracle,databases,1,60,1.7
+ML Engineer,tableau,data_analysis,1,60,1.7
+ML Engineer,unit testing,tools,1,60,1.7
+ML Engineer,xgboost,ml_ai,1,60,1.7
+Web Developer,javascript,programming,41,57,71.9
+Web Developer,html,web_frontend,38,57,66.7
+Web Developer,css,web_frontend,31,57,54.4
+Web Developer,react,web_frontend,25,57,43.9
+Web Developer,angular,web_frontend,24,57,42.1
+Web Developer,git,tools,16,57,28.1
+Web Developer,typescript,programming,13,57,22.8
+Web Developer,agile,tools,12,57,21.1
+Web Developer,python,programming,12,57,21.1
+Web Developer,sql,databases,11,57,19.3
+Web Developer,java,programming,10,57,17.5
+Web Developer,rest api,web_backend,10,57,17.5
+Web Developer,azure,cloud_devops,9,57,15.8
+Web Developer,c#,programming,9,57,15.8
+Web Developer,php,programming,9,57,15.8
+Web Developer,ui/ux design,web_frontend,9,57,15.8
+Web Developer,unit testing,tools,9,57,15.8
+Web Developer,.net,web_backend,8,57,14.0
+Web Developer,aws,cloud_devops,8,57,14.0
+Web Developer,jquery,web_frontend,8,57,14.0
+Web Developer,json,web_backend,8,57,14.0
+Web Developer,artificial intelligence,ml_ai,7,57,12.3
+Web Developer,node.js,web_backend,7,57,12.3
+Web Developer,responsive design,web_frontend,7,57,12.3
+Web Developer,wordpress,web_frontend,7,57,12.3
+Web Developer,bootstrap,web_frontend,6,57,10.5
+Web Developer,ci/cd,cloud_devops,6,57,10.5
+Web Developer,devops,cloud_devops,6,57,10.5
+Web Developer,figma,tools,6,57,10.5
+Web Developer,oracle,databases,6,57,10.5
+Web Developer,vue.js,web_frontend,6,57,10.5
+Web Developer,jira,tools,5,57,8.8
+Web Developer,redux,web_frontend,5,57,8.8
+Web Developer,mysql,databases,4,57,7.0
+Web Developer,next.js,web_frontend,4,57,7.0
+Web Developer,nosql,databases,4,57,7.0
+Web Developer,spring,java_ecosystem,4,57,7.0
+Web Developer,tailwind css,web_frontend,4,57,7.0
+Web Developer,test driven development,tools,4,57,7.0
+Web Developer,adobe experience manager,web_frontend,3,57,5.3
+Web Developer,c++,programming,3,57,5.3
+Web Developer,data analysis,data_analysis,3,57,5.3
+Web Developer,docker,cloud_devops,3,57,5.3
+Web Developer,excel,data_analysis,3,57,5.3
+Web Developer,github,tools,3,57,5.3
+Web Developer,google cloud,cloud_devops,3,57,5.3
+Web Developer,graphql,web_backend,3,57,5.3
+Web Developer,sql server,databases,3,57,5.3
+Web Developer,data structures and algorithms,programming,2,57,3.5
+Web Developer,django,web_backend,2,57,3.5
+Web Developer,hadoop,data_analysis,2,57,3.5
+Web Developer,jsp,java_ecosystem,2,57,3.5
+Web Developer,kubernetes,cloud_devops,2,57,3.5
+Web Developer,machine learning,ml_ai,2,57,3.5
+Web Developer,mongodb,databases,2,57,3.5
+Web Developer,power bi,data_analysis,2,57,3.5
+Web Developer,scala,programming,2,57,3.5
+Web Developer,scrum,tools,2,57,3.5
+Web Developer,spring mvc,java_ecosystem,2,57,3.5
+Web Developer,web accessibility,web_frontend,2,57,3.5
+Web Developer,a/b testing,data_analysis,1,57,1.8
+Web Developer,elasticsearch,databases,1,57,1.8
+Web Developer,flask,web_backend,1,57,1.8
+Web Developer,flutter,web_frontend,1,57,1.8
+Web Developer,generative ai,ml_ai,1,57,1.8
+Web Developer,github actions,cloud_devops,1,57,1.8
+Web Developer,hibernate,java_ecosystem,1,57,1.8
+Web Developer,java ee,java_ecosystem,1,57,1.8
+Web Developer,jpa,java_ecosystem,1,57,1.8
+Web Developer,junit,java_ecosystem,1,57,1.8
+Web Developer,laravel,web_backend,1,57,1.8
+Web Developer,linux,cloud_devops,1,57,1.8
+Web Developer,microservices,web_backend,1,57,1.8
+Web Developer,object oriented programming,programming,1,57,1.8
+Web Developer,postgresql,databases,1,57,1.8
+Web Developer,servlets,java_ecosystem,1,57,1.8
+Web Developer,spring boot,java_ecosystem,1,57,1.8

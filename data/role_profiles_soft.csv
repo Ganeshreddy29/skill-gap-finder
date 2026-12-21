@@ -1,0 +1,40 @@
+role,skill,category,postings_with_skill,total_postings,percent
+Data Analyst,communication,soft_skills,31,58,53.4
+Data Analyst,attention to detail,soft_skills,20,58,34.5
+Data Analyst,problem solving,soft_skills,17,58,29.3
+Data Analyst,analytical skills,soft_skills,11,58,19.0
+Data Analyst,leadership,soft_skills,11,58,19.0
+Data Analyst,collaboration,soft_skills,8,58,13.8
+Data Analyst,critical thinking,soft_skills,3,58,5.2
+Data Analyst,teamwork,soft_skills,2,58,3.4
+Data Analyst,presentation skills,soft_skills,1,58,1.7
+Data Analyst,stakeholder management,soft_skills,1,58,1.7
+Data Analyst,time management,soft_skills,1,58,1.7
+Java Developer,communication,soft_skills,20,60,33.3
+Java Developer,problem solving,soft_skills,18,60,30.0
+Java Developer,leadership,soft_skills,8,60,13.3
+Java Developer,collaboration,soft_skills,5,60,8.3
+Java Developer,teamwork,soft_skills,4,60,6.7
+Java Developer,attention to detail,soft_skills,3,60,5.0
+Java Developer,analytical skills,soft_skills,2,60,3.3
+Java Developer,critical thinking,soft_skills,2,60,3.3
+Java Developer,presentation skills,soft_skills,2,60,3.3
+Java Developer,time management,soft_skills,1,60,1.7
+ML Engineer,communication,soft_skills,26,60,43.3
+ML Engineer,collaboration,soft_skills,17,60,28.3
+ML Engineer,problem solving,soft_skills,16,60,26.7
+ML Engineer,leadership,soft_skills,6,60,10.0
+ML Engineer,analytical skills,soft_skills,3,60,5.0
+ML Engineer,teamwork,soft_skills,3,60,5.0
+ML Engineer,attention to detail,soft_skills,2,60,3.3
+ML Engineer,critical thinking,soft_skills,1,60,1.7
+ML Engineer,presentation skills,soft_skills,1,60,1.7
+ML Engineer,time management,soft_skills,1,60,1.7
+Web Developer,communication,soft_skills,29,57,50.9
+Web Developer,problem solving,soft_skills,21,57,36.8
+Web Developer,collaboration,soft_skills,14,57,24.6
+Web Developer,attention to detail,soft_skills,8,57,14.0
+Web Developer,teamwork,soft_skills,6,57,10.5
+Web Developer,leadership,soft_skills,4,57,7.0
+Web Developer,analytical skills,soft_skills,2,57,3.5
+Web Developer,time management,soft_skills,1,57,1.8
