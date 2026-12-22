@@ -14,7 +14,8 @@ A Python + pandas + Streamlit app that compares your skills with company job req
 - [x] Day 8: check extractor accuracy
 - [x] Day 9: role profiles (skill demand per role)
 - [x] Day 10: charts and separating soft skills
-- [ ] Day 11: match score and skill gap
+- [x] Day 11: match score and skill gap
+- [ ] Day 12: learning roadmap data (roadmap.json)
 
 ## What Day 2 does
 
@@ -125,6 +126,24 @@ Fixes made to `skills.json`: the aliases "c" and "go" were removed, because they
 ![ML Engineer: top 10 technical skills](charts/ml_engineer.png)
 ![Web Developer: top 10 technical skills](charts/web_developer.png)
 
+## What Day 11 does
+
+`matcher.py` is a reusable module. Its function `match_skills(role, user_skills)` compares a user's skills with the top 20 technical skills of a role (from `data/role_profiles_tech.csv`) and returns one dictionary with:
+
+- the recognised skills and the not recognised words. It reuses `alias_to_skill` from `extractor.py`, so "PowerBI", "ML" and "sklearn" become "power bi", "machine learning" and "scikit-learn". Capital letters and extra spaces are ignored. Main skill names also work, so "C" and "Go" are recognised even though their short aliases were removed on Day 8.
+- the top 20 skills the user has, and recognised skills that are not in the top 20
+- a **weighted score**: the sum of the percents of the skills they have, divided by the sum of the percents of all 20 skills, times 100. Skills that more postings ask for count more.
+- a **simple score**: the number of skills they have, out of 20
+- the missing skills, from most wanted to least, each with a priority: High (40% or more), Medium (20% to 40%) or Low (below 20%)
+- the top 3 soft skills of the role
+
+When two skills have the same percent, the one first in A to Z order comes first. This decides the 20th skill for ML Engineer and Web Developer. An unknown role raises a `ValueError`. Run `python3 matcher.py` to see a quick example.
+
+`day11.py` uses `match_skills()`:
+
+- prints the results for 3 example students (Data Analyst, Java Developer, ML Engineer)
+- runs 13 tests with expected answers written by hand and prints PASS or FAIL for each
+
 ## Data source
 
 Job postings come from the Kaggle dataset **"LinkedIn Job Postings (2023-2024)"** by Arsh Koneru, licensed under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).
@@ -143,4 +162,5 @@ python3 day7.py
 python3 day8.py
 python3 day9.py
 python3 day10.py
+python3 day11.py
 ```
