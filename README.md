@@ -15,7 +15,8 @@ A Python + pandas + Streamlit app that compares your skills with company job req
 - [x] Day 9: role profiles (skill demand per role)
 - [x] Day 10: charts and separating soft skills
 - [x] Day 11: match score and skill gap
-- [ ] Day 12: learning roadmap data (roadmap.json)
+- [x] Day 12: learning roadmap data (roadmap.json)
+- [ ] Day 13: roadmap generator
 
 ## What Day 2 does
 
@@ -144,6 +145,35 @@ When two skills have the same percent, the one first in A to Z order comes first
 - prints the results for 3 example students (Data Analyst, Java Developer, ML Engineer)
 - runs 13 tests with expected answers written by hand and prints PASS or FAIL for each
 
+## What Day 12 does
+
+`roadmap.json` holds learning roadmap data for 59 skills: the 56 skills that `matcher.py` can show as missing (the top 20 technical skills of the 4 roles, joined without repeats), plus 3 extra entries (json, linux, docker) that are only there as prerequisites. Each entry has:
+
+- `level`: 1 = foundation (no prerequisites), 2 = needs a level 1 skill, 3 = needs a level 2 skill
+- `hours`: about how long a beginner needs to learn the basics
+- `prerequisites`: only the direct ones (spring boot needs spring, and spring needs java, so java is not listed under spring boot)
+- `resources`: 1 or 2 free resources (official documentation or well-known free learning sites)
+- `practice`: a mini-project idea to put on GitHub
+
+**Note:** the levels, hours, prerequisites, resources and practice ideas were drafted with AI assistance. They are rough estimates, not measured facts. Every link was opened and checked on 23 December 2026, but websites can change.
+
+`day12.py` checks `roadmap.json`:
+
+- every skill `matcher.py` can show as missing has an entry
+- every key is a main skill name in `skills.json`
+- every entry has all 5 fields with the right types
+- every prerequisite has its own entry and a lower level, which also makes loops (A needs B, B needs A) impossible
+- an extra check: levels match the prerequisites, at most 3 prerequisites, practice ideas of at most 15 words, and no YouTube links
+
+If every check passes, it also prints the skills per level, the 5 skills with the most hours, the total hours per role and the entry for spring boot:
+
+| Role | Top 20 skills | With prerequisites outside the top 20 |
+|---|---|---|
+| Data Analyst | 516 hours | 576 hours |
+| Java Developer | 482 hours | 555 hours |
+| ML Engineer | 656 hours | 701 hours |
+| Web Developer | 536 hours | 539 hours |
+
 ## Data source
 
 Job postings come from the Kaggle dataset **"LinkedIn Job Postings (2023-2024)"** by Arsh Koneru, licensed under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).
@@ -163,4 +193,5 @@ python3 day8.py
 python3 day9.py
 python3 day10.py
 python3 day11.py
+python3 day12.py
 ```

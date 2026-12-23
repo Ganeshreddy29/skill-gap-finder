@@ -1,0 +1,567 @@
+{
+  "agile": {
+    "level": 1,
+    "hours": 6,
+    "prerequisites": [],
+    "resources": [
+      {"name": "Manifesto for Agile Software Development", "url": "https://agilemanifesto.org/"},
+      {"name": "Agile Coach (Atlassian)", "url": "https://www.atlassian.com/agile"}
+    ],
+    "practice": "Plan a personal project as user stories on a GitHub Projects board."
+  },
+  "aws": {
+    "level": 1,
+    "hours": 25,
+    "prerequisites": [],
+    "resources": [
+      {"name": "AWS Skill Builder", "url": "https://skillbuilder.aws/"},
+      {"name": "Getting started with AWS (official)", "url": "https://aws.amazon.com/getting-started/"}
+    ],
+    "practice": "Host a static portfolio website on Amazon S3."
+  },
+  "azure": {
+    "level": 1,
+    "hours": 25,
+    "prerequisites": [],
+    "resources": [
+      {"name": "Training for Azure (Microsoft Learn)", "url": "https://learn.microsoft.com/en-us/training/azure/"}
+    ],
+    "practice": "Deploy a static website with Azure Static Web Apps."
+  },
+  "c#": {
+    "level": 1,
+    "hours": 40,
+    "prerequisites": [],
+    "resources": [
+      {"name": "C# guide (Microsoft Learn)", "url": "https://learn.microsoft.com/en-us/dotnet/csharp/"}
+    ],
+    "practice": "Build a console to-do list app in C#."
+  },
+  "c++": {
+    "level": 1,
+    "hours": 50,
+    "prerequisites": [],
+    "resources": [
+      {"name": "LearnCpp.com", "url": "https://www.learncpp.com/"}
+    ],
+    "practice": "Build a command-line bank account manager in C++."
+  },
+  "data visualization": {
+    "level": 1,
+    "hours": 15,
+    "prerequisites": [],
+    "resources": [
+      {"name": "Fundamentals of Data Visualization (free book)", "url": "https://clauswilke.com/dataviz/"}
+    ],
+    "practice": "Redesign three misleading charts from the news and explain each fix."
+  },
+  "excel": {
+    "level": 1,
+    "hours": 20,
+    "prerequisites": [],
+    "resources": [
+      {"name": "Excel help and learning (Microsoft)", "url": "https://support.microsoft.com/en-us/excel"},
+      {"name": "Exceljet", "url": "https://exceljet.net/"}
+    ],
+    "practice": "Build a monthly budget workbook with formulas, a pivot table and a chart."
+  },
+  "git": {
+    "level": 1,
+    "hours": 10,
+    "prerequisites": [],
+    "resources": [
+      {"name": "Pro Git book (official)", "url": "https://git-scm.com/book/en/v2"},
+      {"name": "Learn Git Branching (interactive)", "url": "https://learngitbranching.js.org/"}
+    ],
+    "practice": "Publish a project on GitHub with clear commits, branches and a README."
+  },
+  "google cloud": {
+    "level": 1,
+    "hours": 25,
+    "prerequisites": [],
+    "resources": [
+      {"name": "Get started with Google Cloud (official)", "url": "https://docs.cloud.google.com/docs/get-started"}
+    ],
+    "practice": "Host a static website on Google Cloud Storage."
+  },
+  "html": {
+    "level": 1,
+    "hours": 15,
+    "prerequisites": [],
+    "resources": [
+      {"name": "Learn HTML (web.dev)", "url": "https://web.dev/learn/html"},
+      {"name": "Structuring content with HTML (MDN)", "url": "https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/Structuring_content"}
+    ],
+    "practice": "Build a personal portfolio page using semantic HTML elements."
+  },
+  "java": {
+    "level": 1,
+    "hours": 50,
+    "prerequisites": [],
+    "resources": [
+      {"name": "Learn Java (dev.java, official)", "url": "https://dev.java/learn/"},
+      {"name": "Java Programming MOOC (University of Helsinki)", "url": "https://java-programming.mooc.fi/"}
+    ],
+    "practice": "Build a console library system to add, search and borrow books."
+  },
+  "javascript": {
+    "level": 1,
+    "hours": 40,
+    "prerequisites": [],
+    "resources": [
+      {"name": "JavaScript Guide (MDN)", "url": "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide"},
+      {"name": "The Modern JavaScript Tutorial", "url": "https://javascript.info/"}
+    ],
+    "practice": "Build a to-do list web app that saves tasks in localStorage."
+  },
+  "json": {
+    "level": 1,
+    "hours": 3,
+    "prerequisites": [],
+    "resources": [
+      {"name": "Introducing JSON (json.org)", "url": "https://www.json.org/json-en.html"},
+      {"name": "Working with JSON (MDN)", "url": "https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/Scripting/JSON"}
+    ],
+    "practice": "Write a script that reads a JSON file and prints a summary."
+  },
+  "linux": {
+    "level": 1,
+    "hours": 20,
+    "prerequisites": [],
+    "resources": [
+      {"name": "The Linux command line for beginners (Ubuntu)", "url": "https://ubuntu.com/tutorials/command-line-for-beginners"},
+      {"name": "The Linux Command Line (free book)", "url": "https://linuxcommand.org/tlcl.php"}
+    ],
+    "practice": "Write a bash script that backs up a folder with a date stamp."
+  },
+  "python": {
+    "level": 1,
+    "hours": 40,
+    "prerequisites": [],
+    "resources": [
+      {"name": "The Python Tutorial (official)", "url": "https://docs.python.org/3/tutorial/"},
+      {"name": "Python for Everybody (free course)", "url": "https://www.py4e.com/"}
+    ],
+    "practice": "Build a command-line expense tracker that saves data to a CSV file."
+  },
+  "r": {
+    "level": 1,
+    "hours": 30,
+    "prerequisites": [],
+    "resources": [
+      {"name": "R for Data Science, 2nd edition (free book)", "url": "https://r4ds.hadley.nz/"}
+    ],
+    "practice": "Explore a public dataset in R with dplyr and ggplot2 charts."
+  },
+  "sql": {
+    "level": 1,
+    "hours": 25,
+    "prerequisites": [],
+    "resources": [
+      {"name": "SQLBolt interactive lessons", "url": "https://sqlbolt.com/"},
+      {"name": "PostgreSQL tutorial (official)", "url": "https://www.postgresql.org/docs/current/tutorial.html"}
+    ],
+    "practice": "Design a small library database and write ten useful queries."
+  },
+  "statistics": {
+    "level": 1,
+    "hours": 40,
+    "prerequisites": [],
+    "resources": [
+      {"name": "OpenIntro Statistics (free textbook)", "url": "https://www.openintro.org/book/os/"},
+      {"name": "Seeing Theory (Brown University)", "url": "https://seeing-theory.brown.edu/"}
+    ],
+    "practice": "Analyse a public survey dataset and test one hypothesis about it."
+  },
+  "ui/ux design": {
+    "level": 1,
+    "hours": 30,
+    "prerequisites": [],
+    "resources": [
+      {"name": "UX articles (Nielsen Norman Group)", "url": "https://www.nngroup.com/articles/"},
+      {"name": "Laws of UX", "url": "https://lawsofux.com/"}
+    ],
+    "practice": "Design a mobile app prototype in Figma and explain your design choices."
+  },
+
+  ".net": {
+    "level": 2,
+    "hours": 40,
+    "prerequisites": ["c#"],
+    "resources": [
+      {"name": ".NET documentation (Microsoft Learn)", "url": "https://learn.microsoft.com/en-us/dotnet/"},
+      {"name": "ASP.NET Core documentation (Microsoft Learn)", "url": "https://learn.microsoft.com/en-us/aspnet/core/"}
+    ],
+    "practice": "Build an ASP.NET Core web API for a small library."
+  },
+  "apache kafka": {
+    "level": 2,
+    "hours": 20,
+    "prerequisites": ["java"],
+    "resources": [
+      {"name": "Apache Kafka quickstart (official)", "url": "https://kafka.apache.org/quickstart"},
+      {"name": "Apache Kafka 101 (Confluent Developer)", "url": "https://developer.confluent.io/courses/apache-kafka/events/"}
+    ],
+    "practice": "Build a Java producer and consumer that stream fake order events."
+  },
+  "apache spark": {
+    "level": 2,
+    "hours": 25,
+    "prerequisites": ["python", "sql"],
+    "resources": [
+      {"name": "Spark quick start (official)", "url": "https://spark.apache.org/docs/latest/quick-start.html"}
+    ],
+    "practice": "Analyse a large CSV file with PySpark and summarise it with Spark SQL."
+  },
+  "artificial intelligence": {
+    "level": 2,
+    "hours": 30,
+    "prerequisites": ["python"],
+    "resources": [
+      {"name": "Elements of AI (free course)", "url": "https://www.elementsofai.com/"},
+      {"name": "CS50's Introduction to AI with Python (Harvard)", "url": "https://cs50.harvard.edu/ai/"}
+    ],
+    "practice": "Build a tic-tac-toe player that never loses, using minimax search."
+  },
+  "ci/cd": {
+    "level": 2,
+    "hours": 15,
+    "prerequisites": ["git"],
+    "resources": [
+      {"name": "GitHub Actions documentation", "url": "https://docs.github.com/en/actions"},
+      {"name": "Continuous Integration (Martin Fowler)", "url": "https://martinfowler.com/articles/continuousIntegration.html"}
+    ],
+    "practice": "Add a GitHub Actions workflow that runs your tests on every push."
+  },
+  "css": {
+    "level": 2,
+    "hours": 25,
+    "prerequisites": ["html"],
+    "resources": [
+      {"name": "Learn CSS (web.dev)", "url": "https://web.dev/learn/css"},
+      {"name": "CSS styling basics (MDN)", "url": "https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/Styling_basics"}
+    ],
+    "practice": "Style your portfolio page with Flexbox, Grid and a mobile layout."
+  },
+  "data analysis": {
+    "level": 2,
+    "hours": 40,
+    "prerequisites": ["python", "statistics"],
+    "resources": [
+      {"name": "pandas getting started tutorials (official)", "url": "https://pandas.pydata.org/docs/getting_started/intro_tutorials/index.html"},
+      {"name": "Python for Data Analysis, 3rd edition (free online)", "url": "https://wesmckinney.com/book/"}
+    ],
+    "practice": "Analyse a public dataset with pandas and write up five key findings."
+  },
+  "data modeling": {
+    "level": 2,
+    "hours": 15,
+    "prerequisites": ["sql"],
+    "resources": [
+      {"name": "Database Design, 2nd edition (free textbook)", "url": "https://opentextbc.ca/dbdesign01/"}
+    ],
+    "practice": "Design the tables for an online shop and draw an ER diagram."
+  },
+  "docker": {
+    "level": 2,
+    "hours": 15,
+    "prerequisites": ["linux"],
+    "resources": [
+      {"name": "Get started with Docker (official)", "url": "https://docs.docker.com/get-started/"}
+    ],
+    "practice": "Write a Dockerfile for a small web app and run it locally."
+  },
+  "etl": {
+    "level": 2,
+    "hours": 20,
+    "prerequisites": ["python", "sql"],
+    "resources": [
+      {"name": "Extract, transform, load (Microsoft Learn)", "url": "https://learn.microsoft.com/en-us/azure/architecture/data-guide/relational-data/etl"},
+      {"name": "Data Engineering Zoomcamp (DataTalksClub)", "url": "https://github.com/DataTalksClub/data-engineering-zoomcamp"}
+    ],
+    "practice": "Write a Python script that cleans a CSV and loads it into SQLite."
+  },
+  "generative ai": {
+    "level": 2,
+    "hours": 20,
+    "prerequisites": ["python"],
+    "resources": [
+      {"name": "Generative AI for Beginners (Microsoft)", "url": "https://github.com/microsoft/generative-ai-for-beginners"}
+    ],
+    "practice": "Build a small app that summarises articles using an LLM API."
+  },
+  "java ee": {
+    "level": 2,
+    "hours": 40,
+    "prerequisites": ["java"],
+    "resources": [
+      {"name": "Jakarta EE Learning Hub (official)", "url": "https://jakarta.ee/learn/"}
+    ],
+    "practice": "Build a small Jakarta EE web app to list and add students."
+  },
+  "jira": {
+    "level": 2,
+    "hours": 5,
+    "prerequisites": ["agile"],
+    "resources": [
+      {"name": "Jira guides (Atlassian)", "url": "https://www.atlassian.com/software/jira/guides"}
+    ],
+    "practice": "Plan a project backlog in free Jira and link issues to GitHub commits."
+  },
+  "jquery": {
+    "level": 2,
+    "hours": 10,
+    "prerequisites": ["javascript", "html"],
+    "resources": [
+      {"name": "jQuery Learning Center (official)", "url": "https://learn.jquery.com/"}
+    ],
+    "practice": "Build an image gallery with jQuery show and hide effects."
+  },
+  "machine learning": {
+    "level": 2,
+    "hours": 60,
+    "prerequisites": ["python", "statistics"],
+    "resources": [
+      {"name": "Machine Learning Crash Course (Google)", "url": "https://developers.google.com/machine-learning/crash-course"},
+      {"name": "scikit-learn getting started (official)", "url": "https://scikit-learn.org/stable/getting_started.html"}
+    ],
+    "practice": "Train a model to predict Titanic survival and report its accuracy."
+  },
+  "oracle": {
+    "level": 2,
+    "hours": 20,
+    "prerequisites": ["sql"],
+    "resources": [
+      {"name": "Oracle Database documentation (official)", "url": "https://docs.oracle.com/en/database/"},
+      {"name": "SQL Language (Oracle)", "url": "https://www.oracle.com/database/technologies/appdev/sql.html"}
+    ],
+    "practice": "Write PL/SQL procedures for a small student marks database."
+  },
+  "php": {
+    "level": 2,
+    "hours": 30,
+    "prerequisites": ["html"],
+    "resources": [
+      {"name": "PHP manual (official)", "url": "https://www.php.net/manual/en/"},
+      {"name": "PHP: The Right Way", "url": "https://phptherightway.com/"}
+    ],
+    "practice": "Build a contact form in PHP that saves messages to a file."
+  },
+  "power bi": {
+    "level": 2,
+    "hours": 20,
+    "prerequisites": ["excel", "data visualization"],
+    "resources": [
+      {"name": "Training for Power BI (Microsoft Learn)", "url": "https://learn.microsoft.com/en-us/training/powerplatform/power-bi"},
+      {"name": "Power BI documentation (Microsoft Learn)", "url": "https://learn.microsoft.com/en-us/power-bi/"}
+    ],
+    "practice": "Build an interactive sales dashboard in Power BI Desktop."
+  },
+  "react": {
+    "level": 2,
+    "hours": 40,
+    "prerequisites": ["javascript", "html"],
+    "resources": [
+      {"name": "Learn React (official)", "url": "https://react.dev/learn"}
+    ],
+    "practice": "Build a weather app in React that fetches data from a free API."
+  },
+  "rest api": {
+    "level": 2,
+    "hours": 15,
+    "prerequisites": ["json"],
+    "resources": [
+      {"name": "An overview of HTTP (MDN)", "url": "https://developer.mozilla.org/en-US/docs/Web/HTTP/Guides/Overview"},
+      {"name": "Web API design best practices (Microsoft Learn)", "url": "https://learn.microsoft.com/en-us/azure/architecture/best-practices/api-design"}
+    ],
+    "practice": "Build a REST API for a book list with GET, POST and DELETE."
+  },
+  "sas": {
+    "level": 2,
+    "hours": 30,
+    "prerequisites": ["statistics"],
+    "resources": [
+      {"name": "SAS OnDemand for Academics (free)", "url": "https://www.sas.com/en_us/software/on-demand-for-academics.html"}
+    ],
+    "practice": "Analyse a public dataset in SAS OnDemand and share the code."
+  },
+  "scrum": {
+    "level": 2,
+    "hours": 6,
+    "prerequisites": ["agile"],
+    "resources": [
+      {"name": "The Scrum Guide", "url": "https://scrumguides.org/scrum-guide.html"}
+    ],
+    "practice": "Run a two-week sprint on a team project and note each Scrum event."
+  },
+  "spring": {
+    "level": 2,
+    "hours": 30,
+    "prerequisites": ["java"],
+    "resources": [
+      {"name": "Spring Framework documentation (official)", "url": "https://docs.spring.io/spring-framework/reference/"},
+      {"name": "Spring quickstart (official)", "url": "https://spring.io/quickstart"}
+    ],
+    "practice": "Build a console quiz app wired together with Spring dependency injection."
+  },
+  "tableau": {
+    "level": 2,
+    "hours": 20,
+    "prerequisites": ["data visualization"],
+    "resources": [
+      {"name": "Get Started with Tableau Desktop (official)", "url": "https://help.tableau.com/current/guides/get-started-tutorial/en-us/get-started-tutorial-home.htm"},
+      {"name": "Tableau Public (free)", "url": "https://public.tableau.com/"}
+    ],
+    "practice": "Publish an interactive dashboard about a public dataset on Tableau Public."
+  },
+  "typescript": {
+    "level": 2,
+    "hours": 20,
+    "prerequisites": ["javascript"],
+    "resources": [
+      {"name": "The TypeScript Handbook (official)", "url": "https://www.typescriptlang.org/docs/handbook/intro.html"}
+    ],
+    "practice": "Convert a small JavaScript project to TypeScript with strict mode on."
+  },
+  "unit testing": {
+    "level": 2,
+    "hours": 10,
+    "prerequisites": ["javascript"],
+    "resources": [
+      {"name": "Jest getting started (official)", "url": "https://jestjs.io/docs/getting-started"},
+      {"name": "Unit Test (Martin Fowler)", "url": "https://martinfowler.com/bliki/UnitTest.html"}
+    ],
+    "practice": "Write Jest tests for a small JavaScript utility library."
+  },
+
+  "angular": {
+    "level": 3,
+    "hours": 40,
+    "prerequisites": ["typescript", "html"],
+    "resources": [
+      {"name": "Angular tutorials (official)", "url": "https://angular.dev/tutorials"}
+    ],
+    "practice": "Build a recipe list app with search, using Angular components."
+  },
+  "data cleaning": {
+    "level": 3,
+    "hours": 15,
+    "prerequisites": ["data analysis"],
+    "resources": [
+      {"name": "Working with missing data (pandas, official)", "url": "https://pandas.pydata.org/docs/user_guide/missing_data.html"}
+    ],
+    "practice": "Clean a messy real-world CSV file and document every fix you made."
+  },
+  "data warehousing": {
+    "level": 3,
+    "hours": 25,
+    "prerequisites": ["data modeling", "etl"],
+    "resources": [
+      {"name": "Dimensional modeling techniques (Kimball Group)", "url": "https://www.kimballgroup.com/data-warehouse-business-intelligence-resources/kimball-techniques/dimensional-modeling-techniques/"}
+    ],
+    "practice": "Design a star schema for shop sales and load sample data into it."
+  },
+  "deep learning": {
+    "level": 3,
+    "hours": 60,
+    "prerequisites": ["machine learning"],
+    "resources": [
+      {"name": "Practical Deep Learning for Coders (fast.ai)", "url": "https://course.fast.ai/"},
+      {"name": "Dive into Deep Learning (free book)", "url": "https://d2l.ai/"}
+    ],
+    "practice": "Train an image classifier on a small photo dataset you collected."
+  },
+  "devops": {
+    "level": 3,
+    "hours": 20,
+    "prerequisites": ["ci/cd", "docker"],
+    "resources": [
+      {"name": "What is DevOps? (Atlassian)", "url": "https://www.atlassian.com/devops"},
+      {"name": "DevOps roadmap (roadmap.sh)", "url": "https://roadmap.sh/devops"}
+    ],
+    "practice": "Build a pipeline that tests, builds a Docker image and deploys an app."
+  },
+  "jenkins": {
+    "level": 3,
+    "hours": 15,
+    "prerequisites": ["ci/cd"],
+    "resources": [
+      {"name": "Jenkins tutorials (official)", "url": "https://www.jenkins.io/doc/tutorials/"},
+      {"name": "Jenkins User Handbook (official)", "url": "https://www.jenkins.io/doc/book/"}
+    ],
+    "practice": "Set up a Jenkins pipeline that builds and tests a project on every push."
+  },
+  "kubernetes": {
+    "level": 3,
+    "hours": 30,
+    "prerequisites": ["docker"],
+    "resources": [
+      {"name": "Learn Kubernetes Basics (official)", "url": "https://kubernetes.io/docs/tutorials/kubernetes-basics/"}
+    ],
+    "practice": "Deploy a small web app to a local Kubernetes cluster with minikube."
+  },
+  "large language models": {
+    "level": 3,
+    "hours": 30,
+    "prerequisites": ["machine learning"],
+    "resources": [
+      {"name": "Hugging Face LLM Course (free)", "url": "https://huggingface.co/learn/llm-course/chapter1/1"}
+    ],
+    "practice": "Build a chatbot that answers questions about your own notes."
+  },
+  "microservices": {
+    "level": 3,
+    "hours": 30,
+    "prerequisites": ["rest api", "docker"],
+    "resources": [
+      {"name": "Microservices (Martin Fowler)", "url": "https://martinfowler.com/articles/microservices.html"},
+      {"name": "Microservices patterns (microservices.io)", "url": "https://microservices.io/"}
+    ],
+    "practice": "Split a shop app into two services that talk through REST APIs."
+  },
+  "natural language processing": {
+    "level": 3,
+    "hours": 40,
+    "prerequisites": ["machine learning"],
+    "resources": [
+      {"name": "Advanced NLP with spaCy (free course)", "url": "https://course.spacy.io/"}
+    ],
+    "practice": "Build a sentiment classifier for product reviews."
+  },
+  "predictive modeling": {
+    "level": 3,
+    "hours": 30,
+    "prerequisites": ["machine learning"],
+    "resources": [
+      {"name": "An Introduction to Statistical Learning (free book)", "url": "https://www.statlearning.com/"}
+    ],
+    "practice": "Predict house prices with regression and explain the biggest errors."
+  },
+  "pytorch": {
+    "level": 3,
+    "hours": 30,
+    "prerequisites": ["machine learning"],
+    "resources": [
+      {"name": "PyTorch tutorials (official)", "url": "https://docs.pytorch.org/tutorials/"}
+    ],
+    "practice": "Train a PyTorch image classifier on CIFAR-10 and plot the training loss."
+  },
+  "spring boot": {
+    "level": 3,
+    "hours": 40,
+    "prerequisites": ["spring"],
+    "resources": [
+      {"name": "Spring guides (official)", "url": "https://spring.io/guides"}
+    ],
+    "practice": "Build a small REST API for a to-do list."
+  },
+  "tensorflow": {
+    "level": 3,
+    "hours": 30,
+    "prerequisites": ["machine learning"],
+    "resources": [
+      {"name": "TensorFlow tutorials (official)", "url": "https://www.tensorflow.org/tutorials"}
+    ],
+    "practice": "Build a Keras model that recognises handwritten digits (MNIST)."
+  }
+}
