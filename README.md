@@ -16,7 +16,8 @@ A Python + pandas + Streamlit app that compares your skills with company job req
 - [x] Day 10: charts and separating soft skills
 - [x] Day 11: match score and skill gap
 - [x] Day 12: learning roadmap data (roadmap.json)
-- [ ] Day 13: roadmap generator
+- [x] Day 13: roadmap generator
+- [ ] Day 14: Streamlit app (part 1)
 
 ## What Day 2 does
 
@@ -174,6 +175,23 @@ If every check passes, it also prints the skills per level, the 5 skills with th
 | ML Engineer | 656 hours | 701 hours |
 | Web Developer | 536 hours | 539 hours |
 
+## What Day 13 does
+
+`roadmap.py` is a reusable module. Its function `build_roadmap(role, user_skills, hours_per_week=10)` turns a student's skill gap into a step-by-step learning plan:
+
+- uses `match_skills()` to find the missing top-20 skills
+- adds the prerequisites the student does not have yet, and their prerequisites too, but never a skill the student already has
+- puts the most wanted skills first: it goes through the missing skills from highest percent to lowest (ties A to Z). Just before each skill, it adds the prerequisites the student still needs, and their prerequisites too, lowest level first (same level: higher percent first, then A to Z; prerequisites outside the top 20 count as 0%). A skill that was already added as a prerequisite is not added again, and a top-20 skill added early this way (for example spring, before spring boot) keeps its own priority. Because every prerequisite has a lower level than the skill that needs it (the Day 12 rule), it always comes before that skill.
+- gives each step its hours, priority (or "Prerequisite"), a reason (for example "Missing: wanted in 46.7% of postings" or "Needed before: spring boot"), resources, a practice idea, and the week to finish it by (the running total of hours divided by the hours per week, rounded up)
+- raises a `ValueError` if `hours_per_week` is not a positive number, or if the role is unknown
+
+Run `python3 roadmap.py` to see a quick example.
+
+`day13.py` uses `build_roadmap()`:
+
+- prints the plans for 2 example students: a Java Developer with java, git and sql at 10 hours a week (22 steps, 470 hours, about 47 weeks), and a Data Analyst with Python, Excel and SQL at 15 hours a week (18 steps, 491 hours, about 33 weeks)
+- runs 10 tests with expected answers written by hand and prints PASS or FAIL for each
+
 ## Data source
 
 Job postings come from the Kaggle dataset **"LinkedIn Job Postings (2023-2024)"** by Arsh Koneru, licensed under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).
@@ -194,4 +212,5 @@ python3 day9.py
 python3 day10.py
 python3 day11.py
 python3 day12.py
+python3 day13.py
 ```
