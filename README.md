@@ -17,7 +17,8 @@ A Python + pandas + Streamlit app that compares your skills with company job req
 - [x] Day 11: match score and skill gap
 - [x] Day 12: learning roadmap data (roadmap.json)
 - [x] Day 13: roadmap generator
-- [ ] Day 14: Streamlit app (part 1)
+- [x] Day 14: Streamlit app (part 1)
+- [ ] Day 15: Streamlit app (part 2): learning plan
 
 ## What Day 2 does
 
@@ -192,6 +193,20 @@ Run `python3 roadmap.py` to see a quick example.
 - prints the plans for 2 example students: a Java Developer with java, git and sql at 10 hours a week (22 steps, 470 hours, about 47 weeks), and a Data Analyst with Python, Excel and SQL at 15 hours a week (18 steps, 491 hours, about 33 weeks)
 - runs 10 tests with expected answers written by hand and prints PASS or FAIL for each
 
+## What Day 14 does
+
+`app.py` is the first part of the Streamlit web app. A student picks a role from a dropdown, types their skills separated by commas, and clicks "Find my skill gap". The app uses `match_skills()` from `matcher.py`, so it always gives the same answers as the scripts. It shows:
+
+- how many real job postings the role is based on, and any words that were not recognised
+- the weighted score and the simple score side by side
+- the skills the student has, and their recognised skills that are not in the role's top 20 (these don't change the score)
+- a table of the missing skills (skill, wanted in % of postings, priority), most wanted first
+- the role's top 3 soft skills, and a short explanation of how the scores are worked out
+
+If no skills are typed, it shows a friendly warning instead.
+
+`day14.py` tests the app without opening a browser, using Streamlit's `AppTest`. It runs 5 tests with expected answers written by hand (the app loads, the same scores as `day11.py`, the "not recognised" note, the warning for no skills, and the missing skills table) and prints PASS or FAIL for each. It hides one harmless warning ("missing ScriptRunContext") that Streamlit prints every time `AppTest` starts the app.
+
 ## Data source
 
 Job postings come from the Kaggle dataset **"LinkedIn Job Postings (2023-2024)"** by Arsh Koneru, licensed under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).
@@ -213,4 +228,21 @@ python3 day10.py
 python3 day11.py
 python3 day12.py
 python3 day13.py
+python3 day14.py
 ```
+
+## Run the app
+
+The app needs Streamlit (`python3 -m pip install streamlit`). It was tested with Streamlit 1.50.0.
+
+```
+streamlit run app.py
+```
+
+or, if the `streamlit` command is not found:
+
+```
+python3 -m streamlit run app.py
+```
+
+Streamlit opens the app in your browser (usually at http://localhost:8501). Press Ctrl+C in the terminal to stop it.
