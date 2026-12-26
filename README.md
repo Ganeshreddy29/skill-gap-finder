@@ -18,7 +18,8 @@ A Python + pandas + Streamlit app that compares your skills with company job req
 - [x] Day 12: learning roadmap data (roadmap.json)
 - [x] Day 13: roadmap generator
 - [x] Day 14: Streamlit app (part 1)
-- [ ] Day 15: Streamlit app (part 2): learning plan
+- [x] Day 15: Streamlit app (part 2): learning plan
+- [ ] Day 16: Streamlit app (part 3): polish
 
 ## What Day 2 does
 
@@ -207,6 +208,19 @@ If no skills are typed, it shows a friendly warning instead.
 
 `day14.py` tests the app without opening a browser, using Streamlit's `AppTest`. It runs 5 tests with expected answers written by hand (the app loads, the same scores as `day11.py`, the "not recognised" note, the warning for no skills, and the missing skills table) and prints PASS or FAIL for each. It hides one harmless warning ("missing ScriptRunContext") that Streamlit prints every time `AppTest` starts the app.
 
+## What Day 15 does
+
+`app.py` now also shows a learning plan. The form has a new number box, "Hours you can study per week" (whole numbers from 1 to 40, default 10). When the button is clicked, the app calls `build_roadmap()` from `roadmap.py` once and uses its `match` part (the `match_skills()` result) for the Day 14 results, instead of calling `match_skills()` a second time. Below the Day 14 results, the "Your learning plan" section shows:
+
+- the totals, for example "22 steps, 470 hours in total: about 47 weeks at 10 hours a week."
+- a table of the steps (step, skill, priority, hours, finish week, reason)
+- one expander per step, for example "Step 1: agile (finish by week 1)", with the reason, the free resources as clickable links, and the practice idea
+- a short note that the roadmap data were drafted with AI assistance and are rough estimates
+
+If there is nothing to learn, it shows a success message instead of the plan.
+
+`day15.py` tests the app with `AppTest`, like `day14.py`. It runs 5 tests with expected answers written by hand from `day13.py`'s results (the hours box and its default, the Java Developer plan's totals and first step, the finish week of data analysis in the Data Analyst plan, the success message for a student with all 20 top skills, and the step expanders with their links) and prints PASS or FAIL for each. `day14.py` still passes without any changes.
+
 ## Data source
 
 Job postings come from the Kaggle dataset **"LinkedIn Job Postings (2023-2024)"** by Arsh Koneru, licensed under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).
@@ -229,6 +243,7 @@ python3 day11.py
 python3 day12.py
 python3 day13.py
 python3 day14.py
+python3 day15.py
 ```
 
 ## Run the app
