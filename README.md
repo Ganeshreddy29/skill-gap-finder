@@ -19,7 +19,8 @@ A Python + pandas + Streamlit app that compares your skills with company job req
 - [x] Day 13: roadmap generator
 - [x] Day 14: Streamlit app (part 1)
 - [x] Day 15: Streamlit app (part 2): learning plan
-- [ ] Day 16: Streamlit app (part 3): polish
+- [x] Day 16: Streamlit app (part 3): polish
+- [ ] Day 17: deploy (requirements.txt + Streamlit Community Cloud)
 
 ## What Day 2 does
 
@@ -221,6 +222,19 @@ If there is nothing to learn, it shows a success message instead of the plan.
 
 `day15.py` tests the app with `AppTest`, like `day14.py`. It runs 5 tests with expected answers written by hand from `day13.py`'s results (the hours box and its default, the Java Developer plan's totals and first step, the finish week of data analysis in the Data Analyst plan, the success message for a student with all 20 top skills, and the step expanders with their links) and prints PASS or FAIL for each. `day14.py` still passes without any changes.
 
+## What Day 16 does
+
+`app.py` gets 4 small improvements:
+
+- **One success message:** a student with all 20 top skills now sees one green box (the learning plan's). The message under "Skills to learn" is plain text.
+- **The role's chart:** under the "Skills to learn" table, the app shows the role's chart from `day10.py` (for example `charts/data_analyst.png`) with a short caption. The file is found from the folder of `app.py`, so it works from any folder.
+- **A download button:** "Download my plan (CSV)", under the learning plan table, saves the plan with the same 6 columns as the table. The CSV text comes from `plan_to_csv(plan)`. Clicking the button does not rerun the app, so the results stay on the page.
+- **A sidebar:** what the app does, how to use it in 3 steps, all 153 skills the app recognises grouped by their 10 categories (from `skills.json`, through `extractor.py`), and a link to this GitHub repository.
+
+The page is now built by a function, `main()`, which runs only when Streamlit runs `app.py`. So other files can import `plan_to_csv()` and `chart_path()` from `app.py` without building the page.
+
+`day16.py` tests the app with `AppTest`, like `day15.py`. It runs 5 tests with expected answers written by hand (the app loads and the sidebar has the GitHub link, exactly 1 success message for a student with all 20 top skills, the chart file exists for all 4 roles, `plan_to_csv()` for the Java Developer example, and the sidebar's skills list) and prints PASS or FAIL for each. `day14.py` and `day15.py` still pass, and no expected answer was changed. One line of `day15.py` (plus its comment) now looks for the step expanders only on the main page (`app.main.expander`), because the new sidebar expanders were counted too.
+
 ## Data source
 
 Job postings come from the Kaggle dataset **"LinkedIn Job Postings (2023-2024)"** by Arsh Koneru, licensed under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).
@@ -244,6 +258,7 @@ python3 day12.py
 python3 day13.py
 python3 day14.py
 python3 day15.py
+python3 day16.py
 ```
 
 ## Run the app

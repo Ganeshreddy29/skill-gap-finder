@@ -108,8 +108,8 @@ check("all 20 top skills: the success message, no plan table, and 0 errors",
 
 # Test 5: the Java Developer example has 22 step expanders, and the first one has a link
 app = run_app("Java Developer", "java, git, sql", 10)
-# The first expander is part 1's "How is the score worked out?", the step expanders come after it
-step_expanders = app.expander[1:]
+# Only the main page (app.main), not the sidebar: its first expander is part 1's score explanation, then the steps
+step_expanders = app.main.expander[1:]
 titles_ok = True
 for expander in step_expanders:
     if not expander.label.startswith("Step"):
