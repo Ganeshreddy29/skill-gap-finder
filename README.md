@@ -2,6 +2,10 @@
 
 A Python + pandas + Streamlit app that compares your skills with company job requirements and shows which skills you are missing for placements.
 
+## Live app
+
+Link coming soon.
+
 ## Progress
 
 - [x] Day 1: Python basics, Git and GitHub setup
@@ -21,6 +25,7 @@ A Python + pandas + Streamlit app that compares your skills with company job req
 - [x] Day 15: Streamlit app (part 2): learning plan
 - [x] Day 16: Streamlit app (part 3): polish
 - [ ] Day 17: deploy (requirements.txt + Streamlit Community Cloud)
+- [ ] Day 18: README, diagram and screenshots
 
 ## What Day 2 does
 
@@ -235,6 +240,21 @@ The page is now built by a function, `main()`, which runs only when Streamlit ru
 
 `day16.py` tests the app with `AppTest`, like `day15.py`. It runs 5 tests with expected answers written by hand (the app loads and the sidebar has the GitHub link, exactly 1 success message for a student with all 20 top skills, the chart file exists for all 4 roles, `plan_to_csv()` for the Java Developer example, and the sidebar's skills list) and prints PASS or FAIL for each. `day14.py` and `day15.py` still pass, and no expected answer was changed. One line of `day15.py` (plus its comment) now looks for the step expanders only on the main page (`app.main.expander`), because the new sidebar expanders were counted too.
 
+## What Day 17 does
+
+Day 17 gets the app ready to deploy on Streamlit Community Cloud.
+
+`requirements.txt` lists the packages the server must install. It has only the 2 that `app.py`, `roadmap.py`, `matcher.py` and `extractor.py` import: pandas and streamlit (their other imports, like `json` and `os`, are built into Python). Each one is pinned to the version the app was tested with, for example `streamlit==1.50.0`. Packages that only the day scripts use, like matplotlib, are left out.
+
+`day17.py` is a deploy check. It prints PASS or FAIL for 4 checks:
+
+- `requirements.txt` exists, and each package in it matches the installed version
+- every file the app needs is tracked by git (`git ls-files`): the 4 Python files, `skills.json`, `roadmap.json`, `data/role_profiles_tech.csv`, `data/role_profiles_soft.csv` and the 4 charts
+- nothing from `data/raw` is tracked by git
+- `day14.py`, `day15.py` and `day16.py` still pass (it runs them and reads their "Passed X of Y" lines)
+
+It also prints the Python version. The app was tested with Python 3.13.5.
+
 ## Data source
 
 Job postings come from the Kaggle dataset **"LinkedIn Job Postings (2023-2024)"** by Arsh Koneru, licensed under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).
@@ -259,6 +279,7 @@ python3 day13.py
 python3 day14.py
 python3 day15.py
 python3 day16.py
+python3 day17.py
 ```
 
 ## Run the app
