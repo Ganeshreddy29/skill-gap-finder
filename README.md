@@ -4,7 +4,7 @@ A Python + pandas + Streamlit app that compares your skills with company job req
 
 ## Live app
 
-Link coming soon.
+[https://skill-gap-finder.streamlit.app](https://skill-gap-finder.streamlit.app)
 
 ## Progress
 
@@ -24,7 +24,7 @@ Link coming soon.
 - [x] Day 14: Streamlit app (part 1)
 - [x] Day 15: Streamlit app (part 2): learning plan
 - [x] Day 16: Streamlit app (part 3): polish
-- [ ] Day 17: deploy (requirements.txt + Streamlit Community Cloud)
+- [x] Day 17: deploy (requirements.txt + Streamlit Community Cloud)
 - [ ] Day 18: README, diagram and screenshots
 
 ## What Day 2 does
