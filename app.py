@@ -21,7 +21,7 @@ ROLES = ["Data Analyst", "Java Developer", "ML Engineer", "Web Developer"]
 # The folder of this file (app.py), so the charts are found from any folder
 THIS_FOLDER = os.path.dirname(os.path.abspath(__file__))
 
-# Nice names for the 10 categories in skills.json (the same names as in the README)
+# Nice names for the 10 categories in skills.json (the same names as in docs/build_log.md)
 CATEGORY_NAMES = {
     "programming": "Programming",
     "databases": "Databases",
